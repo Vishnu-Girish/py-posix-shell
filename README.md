@@ -78,6 +78,14 @@ vgs:py-posix-shell$ exit
 
 ---
 
+## Demo
+
+![Shellchenko startup banner and info command](./assets/demo-banner.png)
+
+![Pipelines, redirection, and background jobs](./assets/demo-pipes.png)
+
+---
+
 ## Edge Cases Handled
 | Input / Scenario | Behavior |
 | :--- | :--- |
