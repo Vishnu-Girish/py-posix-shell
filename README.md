@@ -1,4 +1,4 @@
-# shellchenko (`vgs`) — POSIX Shell in Python
+# Shellchenko (`vgs`) — POSIX Shell in Python
 
 > *"You miss 100% of the commits you don't push."* — Andriy Shellchenko
 
